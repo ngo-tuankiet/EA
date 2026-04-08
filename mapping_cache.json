@@ -1,0 +1,14 @@
+{
+    "Exness:UK100_cash": {
+        "standard": "UK100",
+        "manual_fix": false
+    },
+    "XM:XAU_micro": {
+        "standard": "XAUUSD",
+        "manual_fix": false
+    },
+    "ICMarkets:GOLD": {
+        "standard": "XAUUSD",
+        "manual_fix": false
+    }
+}
